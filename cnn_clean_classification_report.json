@@ -1,0 +1,39 @@
+{
+  "cotton-fabric": {
+    "precision": 0.7938388625592417,
+    "recall": 0.9626436781609196,
+    "f1-score": 0.8701298701298701,
+    "support": 348.0
+  },
+  "denim-fabric": {
+    "precision": 0.8333333333333334,
+    "recall": 0.5670103092783505,
+    "f1-score": 0.6748466257668712,
+    "support": 97.0
+  },
+  "silk-fabric": {
+    "precision": 0.8095238095238095,
+    "recall": 0.5666666666666667,
+    "f1-score": 0.6666666666666666,
+    "support": 30.0
+  },
+  "nylon-fabric": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 34.0
+  },
+  "accuracy": 0.7996070726915521,
+  "macro avg": {
+    "precision": 0.6091740013540962,
+    "recall": 0.5240801635264842,
+    "f1-score": 0.5529107906408519,
+    "support": 509.0
+  },
+  "weighted avg": {
+    "precision": 0.7492632058736027,
+    "recall": 0.7996070726915521,
+    "f1-score": 0.7628002308537942,
+    "support": 509.0
+  }
+}
