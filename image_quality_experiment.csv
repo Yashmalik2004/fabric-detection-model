@@ -1,0 +1,754 @@
+Actual,Image,Condition,Predicted,Correct
+cotton-fabric,cotton_1026.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1026.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1026.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1029.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1029.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1029.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1030.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1030.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1030.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1031.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1031.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1031.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1032.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1032.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1032.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1040.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1040.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1040.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1041.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1041.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1041.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1046.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_1046.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1046.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1050.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1050.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1050.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1053.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1053.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1053.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1062.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1062.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1062.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1065.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_1065.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1065.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1066.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_1066.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1066.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1073.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1073.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1073.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1090.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1090.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1090.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1106.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1106.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1106.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1114.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1114.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1114.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1126.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1126.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1126.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1135.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1135.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1135.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1136.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1136.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1136.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1142.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1142.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1142.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1149.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1149.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1149.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1169.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1169.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1169.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1187.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1187.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1187.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1191.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1191.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1191.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1192.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1192.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1192.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1198.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1198.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1198.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1202.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1202.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1202.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1203.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1203.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1203.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1207.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1207.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1207.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1218.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1218.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1218.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1227.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1227.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1227.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1237.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1237.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1237.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1238.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1238.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1238.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1245.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1245.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1245.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1247.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1247.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1247.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_125.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_125.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_125.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1293.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1293.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1293.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1298.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1298.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1298.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1301.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1301.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1301.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1308.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1308.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1308.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1324.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1324.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1324.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1331.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1331.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1331.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1335.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1335.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1335.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1336.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1336.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1336.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_135.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_135.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_135.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_136.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_136.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_136.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1388.jpg,Original,denim-fabric,False
+cotton-fabric,cotton_1388.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1388.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_139.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_139.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_139.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1396.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1396.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1396.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1406.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1406.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1406.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1407.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1407.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1407.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1414.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1414.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1414.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1415.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1415.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1415.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1416.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1416.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1416.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1422.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1422.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1422.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1427.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1427.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1427.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_145.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_145.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_145.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1458.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1458.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1458.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_146.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_146.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_146.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1469.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1469.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1469.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1471.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1471.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1471.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1472.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1472.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1472.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1486.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1486.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1486.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1491.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1491.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1491.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1498.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1498.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1498.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1504.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1504.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1504.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1507.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1507.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1507.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1517.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1517.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1517.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1519.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1519.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1519.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1525.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1525.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1525.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1533.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_1533.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1533.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1534.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_1534.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1534.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1536.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1536.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1536.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1557.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1557.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1557.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_156.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_156.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_156.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_157.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_157.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_157.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1574.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1574.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1574.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1579.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1579.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1579.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1584.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1584.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1584.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1620.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1620.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1620.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1623.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1623.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1623.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1625.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1625.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1625.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_163.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_163.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_163.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1631.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1631.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1631.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1643.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1643.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1643.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1652.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1652.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1652.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_166.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_166.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_166.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1694.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1694.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1694.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1696.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1696.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1696.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_17.jpg,Original,nylon-fabric,False
+cotton-fabric,cotton_17.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_17.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1702.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1702.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1702.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1715.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1715.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1715.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1736.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1736.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1736.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1738.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1738.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1738.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1752.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1752.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1752.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1760.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1760.jpg,Blurred,nylon-fabric,False
+cotton-fabric,cotton_1760.jpg,Low Resolution,nylon-fabric,False
+cotton-fabric,cotton_1765.jpg,Original,denim-fabric,False
+cotton-fabric,cotton_1765.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1765.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1801.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1801.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1801.jpg,Low Resolution,cotton-fabric,True
+cotton-fabric,cotton_1805.jpg,Original,cotton-fabric,True
+cotton-fabric,cotton_1805.jpg,Blurred,cotton-fabric,True
+cotton-fabric,cotton_1805.jpg,Low Resolution,cotton-fabric,True
+denim-fabric,denim_105.jpg,Original,denim-fabric,True
+denim-fabric,denim_105.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_105.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_107.jpg,Original,denim-fabric,True
+denim-fabric,denim_107.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_107.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_113.jpg,Original,denim-fabric,True
+denim-fabric,denim_113.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_113.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_115.jpg,Original,denim-fabric,True
+denim-fabric,denim_115.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_115.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_119.jpg,Original,denim-fabric,True
+denim-fabric,denim_119.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_119.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_129.jpg,Original,denim-fabric,True
+denim-fabric,denim_129.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_129.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_136.jpg,Original,denim-fabric,True
+denim-fabric,denim_136.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_136.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_153.jpg,Original,denim-fabric,True
+denim-fabric,denim_153.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_153.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_155.jpg,Original,denim-fabric,True
+denim-fabric,denim_155.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_155.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_167.jpg,Original,denim-fabric,True
+denim-fabric,denim_167.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_167.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_177.jpg,Original,denim-fabric,True
+denim-fabric,denim_177.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_177.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_186.jpg,Original,denim-fabric,True
+denim-fabric,denim_186.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_186.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_197.jpg,Original,denim-fabric,True
+denim-fabric,denim_197.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_197.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_205.jpg,Original,denim-fabric,True
+denim-fabric,denim_205.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_205.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_235.jpg,Original,denim-fabric,True
+denim-fabric,denim_235.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_235.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_246.jpg,Original,denim-fabric,True
+denim-fabric,denim_246.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_246.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_26.jpg,Original,denim-fabric,True
+denim-fabric,denim_26.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_26.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_268.jpg,Original,denim-fabric,True
+denim-fabric,denim_268.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_268.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_270.jpg,Original,denim-fabric,True
+denim-fabric,denim_270.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_270.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_277.jpg,Original,denim-fabric,True
+denim-fabric,denim_277.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_277.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_281.jpg,Original,denim-fabric,True
+denim-fabric,denim_281.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_281.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_283.jpg,Original,denim-fabric,True
+denim-fabric,denim_283.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_283.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_291.jpg,Original,denim-fabric,True
+denim-fabric,denim_291.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_291.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_295.jpg,Original,denim-fabric,True
+denim-fabric,denim_295.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_295.jpg,Low Resolution,nylon-fabric,False
+denim-fabric,denim_302.jpg,Original,denim-fabric,True
+denim-fabric,denim_302.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_302.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_336.jpg,Original,denim-fabric,True
+denim-fabric,denim_336.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_336.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_337.jpg,Original,cotton-fabric,False
+denim-fabric,denim_337.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_337.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_340.jpg,Original,denim-fabric,True
+denim-fabric,denim_340.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_340.jpg,Low Resolution,nylon-fabric,False
+denim-fabric,denim_363.jpg,Original,denim-fabric,True
+denim-fabric,denim_363.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_363.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_37.jpg,Original,denim-fabric,True
+denim-fabric,denim_37.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_37.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_375.jpg,Original,cotton-fabric,False
+denim-fabric,denim_375.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_375.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_409.jpg,Original,denim-fabric,True
+denim-fabric,denim_409.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_409.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_419.jpg,Original,denim-fabric,True
+denim-fabric,denim_419.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_419.jpg,Low Resolution,nylon-fabric,False
+denim-fabric,denim_42.jpg,Original,denim-fabric,True
+denim-fabric,denim_42.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_42.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_432.jpg,Original,denim-fabric,True
+denim-fabric,denim_432.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_432.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_438.jpg,Original,denim-fabric,True
+denim-fabric,denim_438.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_438.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_441.jpg,Original,denim-fabric,True
+denim-fabric,denim_441.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_441.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_442.jpg,Original,denim-fabric,True
+denim-fabric,denim_442.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_442.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_453.jpg,Original,denim-fabric,True
+denim-fabric,denim_453.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_453.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_463.jpg,Original,denim-fabric,True
+denim-fabric,denim_463.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_463.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_483.jpg,Original,denim-fabric,True
+denim-fabric,denim_483.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_483.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_489.jpg,Original,denim-fabric,True
+denim-fabric,denim_489.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_489.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_493.jpg,Original,denim-fabric,True
+denim-fabric,denim_493.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_493.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_508.jpg,Original,denim-fabric,True
+denim-fabric,denim_508.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_508.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_514.jpg,Original,denim-fabric,True
+denim-fabric,denim_514.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_514.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_533.jpg,Original,denim-fabric,True
+denim-fabric,denim_533.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_533.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_543.jpg,Original,denim-fabric,True
+denim-fabric,denim_543.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_543.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_549.jpg,Original,denim-fabric,True
+denim-fabric,denim_549.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_549.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_557.jpg,Original,denim-fabric,True
+denim-fabric,denim_557.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_557.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_565.jpg,Original,denim-fabric,True
+denim-fabric,denim_565.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_565.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_566.jpg,Original,denim-fabric,True
+denim-fabric,denim_566.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_566.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_575.jpg,Original,denim-fabric,True
+denim-fabric,denim_575.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_575.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_579.jpg,Original,denim-fabric,True
+denim-fabric,denim_579.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_579.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_587.jpg,Original,denim-fabric,True
+denim-fabric,denim_587.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_587.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_597.jpg,Original,cotton-fabric,False
+denim-fabric,denim_597.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_597.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_603.jpg,Original,cotton-fabric,False
+denim-fabric,denim_603.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_603.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_612.jpg,Original,denim-fabric,True
+denim-fabric,denim_612.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_612.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_614.jpg,Original,denim-fabric,True
+denim-fabric,denim_614.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_614.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_64.jpg,Original,denim-fabric,True
+denim-fabric,denim_64.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_64.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_74.jpg,Original,denim-fabric,True
+denim-fabric,denim_74.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_74.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_78.jpg,Original,denim-fabric,True
+denim-fabric,denim_78.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_78.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_79.jpg,Original,denim-fabric,True
+denim-fabric,denim_79.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_79.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_86.jpg,Original,denim-fabric,True
+denim-fabric,denim_86.jpg,Blurred,denim-fabric,True
+denim-fabric,denim_86.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_88.jpg,Original,denim-fabric,True
+denim-fabric,denim_88.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_88.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_92.jpg,Original,denim-fabric,True
+denim-fabric,denim_92.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_92.jpg,Low Resolution,cotton-fabric,False
+denim-fabric,denim_94.jpg,Original,denim-fabric,True
+denim-fabric,denim_94.jpg,Blurred,cotton-fabric,False
+denim-fabric,denim_94.jpg,Low Resolution,cotton-fabric,False
+silk-fabric,silk_106.jpg,Original,silk-fabric,True
+silk-fabric,silk_106.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_106.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_113.jpg,Original,silk-fabric,True
+silk-fabric,silk_113.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_113.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_130.jpg,Original,nylon-fabric,False
+silk-fabric,silk_130.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_130.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_14.jpg,Original,silk-fabric,True
+silk-fabric,silk_14.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_14.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_156.jpg,Original,silk-fabric,True
+silk-fabric,silk_156.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_156.jpg,Low Resolution,cotton-fabric,False
+silk-fabric,silk_159.jpg,Original,silk-fabric,True
+silk-fabric,silk_159.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_159.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_16.jpg,Original,silk-fabric,True
+silk-fabric,silk_16.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_16.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_177.jpg,Original,silk-fabric,True
+silk-fabric,silk_177.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_177.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_188.jpg,Original,silk-fabric,True
+silk-fabric,silk_188.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_188.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_19.jpg,Original,silk-fabric,True
+silk-fabric,silk_19.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_19.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_195.jpg,Original,silk-fabric,True
+silk-fabric,silk_195.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_195.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_198.jpg,Original,cotton-fabric,False
+silk-fabric,silk_198.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_198.jpg,Low Resolution,cotton-fabric,False
+silk-fabric,silk_42.jpg,Original,silk-fabric,True
+silk-fabric,silk_42.jpg,Blurred,silk-fabric,True
+silk-fabric,silk_42.jpg,Low Resolution,silk-fabric,True
+silk-fabric,silk_45.jpg,Original,silk-fabric,True
+silk-fabric,silk_45.jpg,Blurred,cotton-fabric,False
+silk-fabric,silk_45.jpg,Low Resolution,cotton-fabric,False
+silk-fabric,silk_5.jpg,Original,silk-fabric,True
+silk-fabric,silk_5.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_5.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_55.jpg,Original,silk-fabric,True
+silk-fabric,silk_55.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_55.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_59.jpg,Original,silk-fabric,True
+silk-fabric,silk_59.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_59.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_7.jpg,Original,silk-fabric,True
+silk-fabric,silk_7.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_7.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_76.jpg,Original,silk-fabric,True
+silk-fabric,silk_76.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_76.jpg,Low Resolution,nylon-fabric,False
+silk-fabric,silk_85.jpg,Original,silk-fabric,True
+silk-fabric,silk_85.jpg,Blurred,nylon-fabric,False
+silk-fabric,silk_85.jpg,Low Resolution,nylon-fabric,False
+nylon-fabric,nylon_102.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_102.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_102.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_103.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_103.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_103.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_107.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_107.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_107.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_113.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_113.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_113.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_116.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_116.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_116.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_118.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_118.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_118.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_119.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_119.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_119.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_12.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_12.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_12.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_128.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_128.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_128.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_132.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_132.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_132.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_134.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_134.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_134.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_137.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_137.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_137.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_14.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_14.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_14.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_142.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_142.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_142.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_144.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_144.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_144.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_145.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_145.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_145.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_146.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_146.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_146.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_152.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_152.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_152.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_153.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_153.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_153.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_155.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_155.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_155.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_156.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_156.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_156.jpg,Low Resolution,silk-fabric,False
+nylon-fabric,nylon_157.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_157.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_157.jpg,Low Resolution,silk-fabric,False
+nylon-fabric,nylon_162.jpg,Original,cotton-fabric,False
+nylon-fabric,nylon_162.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_162.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_168.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_168.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_168.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_17.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_17.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_17.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_173.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_173.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_173.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_175.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_175.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_175.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_177.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_177.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_177.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_193.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_193.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_193.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_196.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_196.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_196.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_197.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_197.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_197.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_2.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_2.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_2.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_20.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_20.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_20.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_202.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_202.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_202.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_207.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_207.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_207.jpg,Low Resolution,cotton-fabric,False
+nylon-fabric,nylon_208.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_208.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_208.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_210.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_210.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_210.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_217.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_217.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_217.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_220.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_220.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_220.jpg,Low Resolution,silk-fabric,False
+nylon-fabric,nylon_224.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_224.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_224.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_23.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_23.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_23.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_25.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_25.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_25.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_27.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_27.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_27.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_35.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_35.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_35.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_37.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_37.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_37.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_46.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_46.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_46.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_51.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_51.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_51.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_53.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_53.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_53.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_55.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_55.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_55.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_59.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_59.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_59.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_6.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_6.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_6.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_60.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_60.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_60.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_61.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_61.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_61.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_64.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_64.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_64.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_67.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_67.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_67.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_71.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_71.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_71.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_72.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_72.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_72.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_75.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_75.jpg,Blurred,cotton-fabric,False
+nylon-fabric,nylon_75.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_81.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_81.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_81.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_83.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_83.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_83.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_92.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_92.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_92.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_95.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_95.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_95.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_97.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_97.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_97.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_98.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_98.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_98.jpg,Low Resolution,nylon-fabric,True
+nylon-fabric,nylon_99.jpg,Original,nylon-fabric,True
+nylon-fabric,nylon_99.jpg,Blurred,nylon-fabric,True
+nylon-fabric,nylon_99.jpg,Low Resolution,nylon-fabric,True
