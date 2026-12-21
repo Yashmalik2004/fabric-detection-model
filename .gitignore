@@ -19,6 +19,10 @@ fabric-dataset-clean/
 # Archived experiment artifacts (large model files)
 experiment_archive/
 
+# Trained model binaries (too large for git; ResNet50 model is 215 MB)
+*.h5
+*.keras
+
 # Python and notebook artifacts
 __pycache__/
 *.py[cod]
