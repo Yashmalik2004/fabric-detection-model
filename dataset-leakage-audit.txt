@@ -1,0 +1,33 @@
+FABRIC DATASET LEAKAGE AUDIT
+Generated: 2026-12-18T14:10:43   Seed: 42   Method: SHA-256 of file bytes (exact duplicates only)
+
+== ORIGINAL DATASET (fabric-dataset/, read-only) ==
+Image files scanned: 3596   Non-image files skipped: 0
+Unique SHA-256 hashes: 3392   Duplicate groups (size > 1): 182
+Redundant duplicate files: 204
+Groups spanning train & validation: 111
+Groups spanning train & test:       64
+Groups spanning validation & test:  28
+Groups with copies inside the same original split: 23
+Groups with conflicting class labels (excluded): 0
+
+== CLEAN DATASET (fabric-dataset-clean/) ==
+class            unique   train     val    test
+cotton-fabric      2320    1624     348     348
+denim-fabric        644     450      97      97
+silk-fabric         200     140      30      30
+nylon-fabric        228     160      34      34
+TOTAL              3392    2374     509     509
+
+== VERIFICATION (re-hashed from the files written to disk) ==
+[PASS] A_no_hash_in_multiple_splits
+[PASS] B_no_repeated_image_within_any_split
+[PASS] C_all_classes_nonzero_in_all_splits
+[PASS] copied_files_match_retained_hashes
+[PASS] original_dataset_unchanged
+Files in clean dataset: 3392   Distinct hashes: 3392
+
+== LIMITATIONS ==
+Only byte-identical files are detected. Near-duplicates (re-encoded, resized, cropped or
+lightly edited copies of the same photo) have different hashes and are NOT detected here;
+a perceptual-hash audit would be needed to rule those out.

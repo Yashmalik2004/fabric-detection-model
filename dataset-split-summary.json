@@ -1,0 +1,102 @@
+{
+  "created": "2026-12-18T14:10:43",
+  "source": "fabric-dataset",
+  "destination": "fabric-dataset-clean",
+  "seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "class_order": [
+    "cotton-fabric",
+    "denim-fabric",
+    "silk-fabric",
+    "nylon-fabric"
+  ],
+  "original_counts": {
+    "train": {
+      "cotton-fabric": 1646,
+      "denim-fabric": 453,
+      "silk-fabric": 140,
+      "nylon-fabric": 220
+    },
+    "validation": {
+      "cotton-fabric": 470,
+      "denim-fabric": 129,
+      "silk-fabric": 40,
+      "nylon-fabric": 111
+    },
+    "test": {
+      "cotton-fabric": 236,
+      "denim-fabric": 66,
+      "silk-fabric": 20,
+      "nylon-fabric": 65
+    }
+  },
+  "original_total_images": 3596,
+  "unique_images_total": 3392,
+  "unique_images_per_class": {
+    "cotton-fabric": 2320,
+    "denim-fabric": 644,
+    "silk-fabric": 200,
+    "nylon-fabric": 228
+  },
+  "duplicate_files_removed": 204,
+  "label_conflict_groups_removed": 0,
+  "non_image_files_skipped": [],
+  "final_counts": {
+    "train": {
+      "cotton-fabric": 1624,
+      "denim-fabric": 450,
+      "silk-fabric": 140,
+      "nylon-fabric": 160
+    },
+    "validation": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    },
+    "test": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    }
+  },
+  "final_totals_per_split": {
+    "train": 2374,
+    "validation": 509,
+    "test": 509
+  },
+  "final_ratios_per_class": {
+    "cotton-fabric": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "denim-fabric": {
+      "train": 0.6988,
+      "validation": 0.1506,
+      "test": 0.1506
+    },
+    "silk-fabric": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "nylon-fabric": {
+      "train": 0.7018,
+      "validation": 0.1491,
+      "test": 0.1491
+    }
+  },
+  "checks": {
+    "A_no_hash_in_multiple_splits": true,
+    "B_no_repeated_image_within_any_split": true,
+    "C_all_classes_nonzero_in_all_splits": true,
+    "copied_files_match_retained_hashes": true,
+    "original_dataset_unchanged": true
+  }
+}
