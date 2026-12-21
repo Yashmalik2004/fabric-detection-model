@@ -1,0 +1,123 @@
+{
+  "model": "ResNet50 (ImageNet) transfer learning",
+  "dataset": "./fabric-dataset-clean",
+  "dataset_note": "Leakage-free splits from build_clean_dataset.py (SHA-256 deduplicated, stratified 70/15/15, seed 42)",
+  "dataset_counts": {
+    "train": {
+      "cotton-fabric": 1624,
+      "denim-fabric": 450,
+      "silk-fabric": 140,
+      "nylon-fabric": 160
+    },
+    "validation": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    },
+    "test": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    }
+  },
+  "class_order": [
+    "cotton-fabric",
+    "denim-fabric",
+    "silk-fabric",
+    "nylon-fabric"
+  ],
+  "config": {
+    "img_size": 224,
+    "batch_size": 16,
+    "interpolation": "bilinear",
+    "preprocessing": "tf.keras.applications.resnet50.preprocess_input",
+    "dropout": 0.3,
+    "head_lr": 0.001,
+    "head_max_epochs": 20,
+    "fine_tune_enabled": true,
+    "fine_tune_lr": 1e-05,
+    "fine_tune_max_epochs": 15,
+    "fine_tune_layers": "conv5_* (BatchNorm frozen)",
+    "early_stopping": "val_loss, patience=4, restore_best_weights=True",
+    "class_weight": {
+      "0": 0.36545566502463056,
+      "1": 1.318888888888889,
+      "2": 4.239285714285714,
+      "3": 3.709375
+    },
+    "class_weight_source": "clean training labels only",
+    "seed": 42
+  },
+  "training": {
+    "head_epochs_run": 20,
+    "head_best_val_loss": 0.08458084613084793,
+    "fine_tune_epochs_run": 8,
+    "fine_tune_best_val_loss": 0.03738277032971382,
+    "final_model_uses_fine_tuning": true
+  },
+  "test_clean_split": {
+    "n_images": 509,
+    "accuracy": 0.974459707736969,
+    "loss": 0.07669021189212799,
+    "precision_macro": 0.9527638218043817,
+    "recall_macro": 0.975532890013453,
+    "f1_macro": 0.9637186505367048,
+    "precision_weighted": 0.9751621494486173,
+    "recall_weighted": 0.9744597249508841,
+    "f1_weighted": 0.9745661297193703,
+    "per_class": {
+      "cotton-fabric": {
+        "precision": 0.9912023460410557,
+        "recall": 0.9712643678160919,
+        "f1-score": 0.9811320754716981,
+        "support": 348.0
+      },
+      "denim-fabric": {
+        "precision": 0.9411764705882353,
+        "recall": 0.9896907216494846,
+        "f1-score": 0.964824120603015,
+        "support": 97.0
+      },
+      "silk-fabric": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 30.0
+      },
+      "nylon-fabric": {
+        "precision": 0.9411764705882353,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.9411764705882353,
+        "support": 34.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        338,
+        6,
+        2,
+        2
+      ],
+      [
+        1,
+        96,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        30,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        32
+      ]
+    ]
+  }
+}
