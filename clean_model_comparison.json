@@ -1,0 +1,463 @@
+{
+  "generated": "2026-12-21T14:35:36",
+  "dataset": "fabric-dataset-clean (SHA-256 deduplicated, stratified 70/15/15, seed 42)",
+  "test_set": {
+    "n_images": 509,
+    "identical_for_both_models": true,
+    "per_class": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    }
+  },
+  "split_counts": {
+    "train": {
+      "cotton-fabric": 1624,
+      "denim-fabric": 450,
+      "silk-fabric": 140,
+      "nylon-fabric": 160
+    },
+    "validation": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    },
+    "test": {
+      "cotton-fabric": 348,
+      "denim-fabric": 97,
+      "silk-fabric": 30,
+      "nylon-fabric": 34
+    }
+  },
+  "models": {
+    "cnn": {
+      "name": "Custom CNN",
+      "model_file": "fabric_detection_model_clean.keras",
+      "test": {
+        "accuracy": 0.7996070726915521,
+        "precision_macro": 0.6091740013540962,
+        "recall_macro": 0.5240801635264842,
+        "f1_macro": 0.5529107906408519,
+        "precision_weighted": 0.7492632058736027,
+        "recall_weighted": 0.7996070726915521,
+        "f1_weighted": 0.7628002308537942
+      },
+      "test_loss": 0.6655511856079102,
+      "per_class": {
+        "cotton-fabric": {
+          "precision": 0.7938388625592417,
+          "recall": 0.9626436781609196,
+          "f1-score": 0.8701298701298701,
+          "support": 348
+        },
+        "denim-fabric": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5670103092783505,
+          "f1-score": 0.6748466257668712,
+          "support": 97
+        },
+        "silk-fabric": {
+          "precision": 0.8095238095238095,
+          "recall": 0.5666666666666667,
+          "f1-score": 0.6666666666666666,
+          "support": 30
+        },
+        "nylon-fabric": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 34
+        }
+      },
+      "confusion_matrix": [
+        [
+          335,
+          9,
+          4,
+          0
+        ],
+        [
+          42,
+          55,
+          0,
+          0
+        ],
+        [
+          12,
+          1,
+          17,
+          0
+        ],
+        [
+          33,
+          1,
+          0,
+          0
+        ]
+      ],
+      "epochs_completed": 6,
+      "best_val_accuracy": 0.8055009841918945,
+      "best_val_loss": 0.5444322824478149,
+      "selected_checkpoint": {
+        "epoch": 1,
+        "val_accuracy": 0.8055009841918945,
+        "val_loss": 0.6725658178329468,
+        "rule": "max val_accuracy (EarlyStopping restore_best_weights)"
+      },
+      "training_seconds": 194.334731,
+      "training_duration": "3 min 14 s",
+      "consistency_checks_passed": 41
+    },
+    "resnet": {
+      "name": "ResNet50",
+      "model_file": "resnet50_fabric_classifier_clean.keras",
+      "test": {
+        "accuracy": 0.9744597249508841,
+        "precision_macro": 0.9527638218043817,
+        "recall_macro": 0.975532890013453,
+        "f1_macro": 0.9637186505367048,
+        "precision_weighted": 0.9751621494486173,
+        "recall_weighted": 0.9744597249508841,
+        "f1_weighted": 0.9745661297193703
+      },
+      "test_loss": 0.07669021189212799,
+      "per_class": {
+        "cotton-fabric": {
+          "precision": 0.9912023460410557,
+          "recall": 0.9712643678160919,
+          "f1-score": 0.9811320754716981,
+          "support": 348
+        },
+        "denim-fabric": {
+          "precision": 0.9411764705882353,
+          "recall": 0.9896907216494846,
+          "f1-score": 0.964824120603015,
+          "support": 97
+        },
+        "silk-fabric": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 30
+        },
+        "nylon-fabric": {
+          "precision": 0.9411764705882353,
+          "recall": 0.9411764705882353,
+          "f1-score": 0.9411764705882353,
+          "support": 34
+        }
+      },
+      "confusion_matrix": [
+        [
+          338,
+          6,
+          2,
+          2
+        ],
+        [
+          1,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          32
+        ]
+      ],
+      "epochs_completed": 28,
+      "best_val_accuracy": 0.9882121682167053,
+      "best_val_loss": 0.03738277032971382,
+      "selected_checkpoint": {
+        "epoch": 24,
+        "val_accuracy": 0.9862475395202637,
+        "val_loss": 0.03738277032971382,
+        "rule": "min val_loss within selected stage 'fine_tune'"
+      },
+      "training_seconds": 2581.8377579999997,
+      "training_duration": "43 min 2 s",
+      "consistency_checks_passed": 41
+    }
+  },
+  "resnet50_training_detail": {
+    "head_epochs_run": 20,
+    "head_best_val_loss": 0.08458084613084793,
+    "fine_tune_epochs_run": 8,
+    "fine_tune_best_val_loss": 0.03738277032971382,
+    "final_model_uses_fine_tuning": true
+  },
+  "statistics": {
+    "overall_mcnemar": {
+      "only_cnn_correct": 8,
+      "only_resnet50_correct": 97,
+      "p_value": 1.4953374522738916e-20,
+      "alpha": 0.05
+    },
+    "paired_bootstrap_resnet50_minus_cnn": {
+      "accuracy_diff_95ci": [
+        0.13948919449901764,
+        0.212180746561886
+      ],
+      "macro_f1_diff_95ci": [
+        0.36208810939409,
+        0.46382070756910115
+      ],
+      "n_resamples": 5000,
+      "seed": 0
+    }
+  },
+  "interpretation": {
+    "overall": "ResNet50 performs better overall on the 509-image clean test split: accuracy +17.49 pts (McNemar p=1.495e-20) and macro F1 +0.4108 (95% bootstrap CI +0.3621 to +0.4638).",
+    "per_class": {
+      "cotton-fabric": "Cotton (n=348): higher F1 = ResNet50 (0.870 vs 0.981); recall 0.963 vs 0.971, McNemar p=0.648 (recall difference not statistically significant)",
+      "denim-fabric": "Denim (n=97): higher F1 = ResNet50 (0.675 vs 0.965); recall 0.567 vs 0.990, McNemar p=9.09e-13",
+      "silk-fabric": "Silk (n=30): higher F1 = ResNet50 (0.667 vs 0.968); recall 0.567 vs 1.000, McNemar p=0.000244",
+      "nylon-fabric": "Nylon (n=34): higher F1 = ResNet50 (0.000 vs 0.941); recall 0.000 vs 0.941, McNemar p=4.66e-10"
+    },
+    "causality_caveat": "Any difference cannot be attributed to architecture alone. Besides the architecture, the two experiments differ in transfer learning (ResNet50 starts from ImageNet weights, the CNN from random initialisation), input resolution (224x224 vs 128x128), preprocessing (ResNet50 preprocess_input vs rescale 1/255), class weighting (ResNet50 uses balanced class weights, the CNN does not), augmentation (ResNet50 adds vertical flips and small shifts with reflect padding), training schedule (two-stage head + conv5 fine-tuning vs single stage) and checkpoint-selection criterion (val_loss vs val_accuracy). Each run used one seed, so run-to-run variance is not measured. Silk (n=30) and nylon (n=34) have small test sets; their per-class metrics are uncertain."
+  },
+  "per_class_detail": {
+    "cotton-fabric": {
+      "higher_f1": "ResNet50",
+      "f1_cnn": 0.8701298701298701,
+      "f1_resnet50": 0.9811320754716981,
+      "recall_cnn": 0.9626436781609196,
+      "recall_resnet50": 0.9712643678160919,
+      "n_test": 348,
+      "only_cnn_correct": 8,
+      "only_resnet50_correct": 11,
+      "recall_mcnemar_p": 0.6476058959960938,
+      "recall_difference_significant": false,
+      "summary": "Cotton (n=348): higher F1 = ResNet50 (0.870 vs 0.981); recall 0.963 vs 0.971, McNemar p=0.648 (recall difference not statistically significant)"
+    },
+    "denim-fabric": {
+      "higher_f1": "ResNet50",
+      "f1_cnn": 0.6748466257668712,
+      "f1_resnet50": 0.964824120603015,
+      "recall_cnn": 0.5670103092783505,
+      "recall_resnet50": 0.9896907216494846,
+      "n_test": 97,
+      "only_cnn_correct": 0,
+      "only_resnet50_correct": 41,
+      "recall_mcnemar_p": 9.094947017729282e-13,
+      "recall_difference_significant": true,
+      "summary": "Denim (n=97): higher F1 = ResNet50 (0.675 vs 0.965); recall 0.567 vs 0.990, McNemar p=9.09e-13"
+    },
+    "silk-fabric": {
+      "higher_f1": "ResNet50",
+      "f1_cnn": 0.6666666666666666,
+      "f1_resnet50": 0.967741935483871,
+      "recall_cnn": 0.5666666666666667,
+      "recall_resnet50": 1.0,
+      "n_test": 30,
+      "only_cnn_correct": 0,
+      "only_resnet50_correct": 13,
+      "recall_mcnemar_p": 0.000244140625,
+      "recall_difference_significant": true,
+      "summary": "Silk (n=30): higher F1 = ResNet50 (0.667 vs 0.968); recall 0.567 vs 1.000, McNemar p=0.000244"
+    },
+    "nylon-fabric": {
+      "higher_f1": "ResNet50",
+      "f1_cnn": 0.0,
+      "f1_resnet50": 0.9411764705882353,
+      "recall_cnn": 0.0,
+      "recall_resnet50": 0.9411764705882353,
+      "n_test": 34,
+      "only_cnn_correct": 0,
+      "only_resnet50_correct": 32,
+      "recall_mcnemar_p": 4.656612873077393e-10,
+      "recall_difference_significant": true,
+      "summary": "Nylon (n=34): higher F1 = ResNet50 (0.000 vs 0.941); recall 0.000 vs 0.941, McNemar p=4.66e-10"
+    }
+  },
+  "experimental_differences": {
+    "input_size": {
+      "Custom CNN": "128x128",
+      "ResNet50": "224x224"
+    },
+    "pretrained_weights": {
+      "Custom CNN": "none (random init)",
+      "ResNet50": "ImageNet"
+    },
+    "class_weights": {
+      "Custom CNN": "none",
+      "ResNet50": {
+        "0": 0.36545566502463056,
+        "1": 1.318888888888889,
+        "2": 4.239285714285714,
+        "3": 3.709375
+      }
+    },
+    "preprocessing": {
+      "Custom CNN": "rescale=1/255",
+      "ResNet50": "tf.keras.applications.resnet50.preprocess_input"
+    },
+    "augmentation": {
+      "Custom CNN": "rotation_range=8, zoom_range=0.08, horizontal_flip=True",
+      "ResNet50": "rotation_range=10, width/height_shift=0.05, zoom_range=0.1, horizontal+vertical flip, fill_mode=reflect"
+    },
+    "early_stopping": {
+      "Custom CNN": "val_accuracy, patience=5, restore_best_weights=True",
+      "ResNet50": "val_loss, patience=4, restore_best_weights=True"
+    },
+    "same_dataset_and_split": true
+  },
+  "data_usage": "Both models were fitted on the clean train split; early stopping and (for ResNet50) the keep-fine-tuning decision used only the clean validation split; the clean test split was used once, for the final evaluation reported here.",
+  "excluded_comparisons": "No comparison with the original CNN results on the contaminated splits or the earlier 251-image sample.",
+  "table": [
+    {
+      "Metric": "Test accuracy",
+      "Custom CNN": 0.7996070726915521,
+      "ResNet50": 0.9744597249508841,
+      "Difference (ResNet50 - CNN)": 0.174852652259332
+    },
+    {
+      "Metric": "Macro precision",
+      "Custom CNN": 0.6091740013540962,
+      "ResNet50": 0.9527638218043817,
+      "Difference (ResNet50 - CNN)": 0.3435898204502855
+    },
+    {
+      "Metric": "Macro recall",
+      "Custom CNN": 0.5240801635264842,
+      "ResNet50": 0.975532890013453,
+      "Difference (ResNet50 - CNN)": 0.45145272648696877
+    },
+    {
+      "Metric": "Macro F1",
+      "Custom CNN": 0.5529107906408519,
+      "ResNet50": 0.9637186505367048,
+      "Difference (ResNet50 - CNN)": 0.4108078598958529
+    },
+    {
+      "Metric": "Weighted F1",
+      "Custom CNN": 0.7628002308537942,
+      "ResNet50": 0.9745661297193703,
+      "Difference (ResNet50 - CNN)": 0.21176589886557606
+    },
+    {
+      "Metric": "Cotton precision",
+      "Custom CNN": 0.7938388625592417,
+      "ResNet50": 0.9912023460410557,
+      "Difference (ResNet50 - CNN)": 0.19736348348181398
+    },
+    {
+      "Metric": "Cotton recall",
+      "Custom CNN": 0.9626436781609196,
+      "ResNet50": 0.9712643678160919,
+      "Difference (ResNet50 - CNN)": 0.008620689655172376
+    },
+    {
+      "Metric": "Cotton f1",
+      "Custom CNN": 0.8701298701298701,
+      "ResNet50": 0.9811320754716981,
+      "Difference (ResNet50 - CNN)": 0.11100220534182803
+    },
+    {
+      "Metric": "Denim precision",
+      "Custom CNN": 0.8333333333333334,
+      "ResNet50": 0.9411764705882353,
+      "Difference (ResNet50 - CNN)": 0.10784313725490191
+    },
+    {
+      "Metric": "Denim recall",
+      "Custom CNN": 0.5670103092783505,
+      "ResNet50": 0.9896907216494846,
+      "Difference (ResNet50 - CNN)": 0.4226804123711341
+    },
+    {
+      "Metric": "Denim f1",
+      "Custom CNN": 0.6748466257668712,
+      "ResNet50": 0.964824120603015,
+      "Difference (ResNet50 - CNN)": 0.2899774948361439
+    },
+    {
+      "Metric": "Silk precision",
+      "Custom CNN": 0.8095238095238095,
+      "ResNet50": 0.9375,
+      "Difference (ResNet50 - CNN)": 0.12797619047619047
+    },
+    {
+      "Metric": "Silk recall",
+      "Custom CNN": 0.5666666666666667,
+      "ResNet50": 1.0,
+      "Difference (ResNet50 - CNN)": 0.43333333333333335
+    },
+    {
+      "Metric": "Silk f1",
+      "Custom CNN": 0.6666666666666666,
+      "ResNet50": 0.967741935483871,
+      "Difference (ResNet50 - CNN)": 0.30107526881720437
+    },
+    {
+      "Metric": "Nylon precision",
+      "Custom CNN": 0.0,
+      "ResNet50": 0.9411764705882353,
+      "Difference (ResNet50 - CNN)": 0.9411764705882353
+    },
+    {
+      "Metric": "Nylon recall",
+      "Custom CNN": 0.0,
+      "ResNet50": 0.9411764705882353,
+      "Difference (ResNet50 - CNN)": 0.9411764705882353
+    },
+    {
+      "Metric": "Nylon f1",
+      "Custom CNN": 0.0,
+      "ResNet50": 0.9411764705882353,
+      "Difference (ResNet50 - CNN)": 0.9411764705882353
+    },
+    {
+      "Metric": "Training duration (s)",
+      "Custom CNN": 194.334731,
+      "ResNet50": 2581.8377579999997,
+      "Difference (ResNet50 - CNN)": 2387.5030269999997
+    },
+    {
+      "Metric": "Best validation accuracy",
+      "Custom CNN": 0.8055009841918945,
+      "ResNet50": 0.9882121682167053,
+      "Difference (ResNet50 - CNN)": null
+    },
+    {
+      "Metric": "Best validation loss",
+      "Custom CNN": 0.5444322824478149,
+      "ResNet50": 0.03738277032971382,
+      "Difference (ResNet50 - CNN)": null
+    },
+    {
+      "Metric": "Selected-epoch validation accuracy",
+      "Custom CNN": 0.8055009841918945,
+      "ResNet50": 0.9862475395202637,
+      "Difference (ResNet50 - CNN)": null
+    },
+    {
+      "Metric": "Selected-epoch validation loss",
+      "Custom CNN": 0.6725658178329468,
+      "ResNet50": 0.03738277032971382,
+      "Difference (ResNet50 - CNN)": null
+    },
+    {
+      "Metric": "Epochs completed",
+      "Custom CNN": 6,
+      "ResNet50": 28,
+      "Difference (ResNet50 - CNN)": null
+    },
+    {
+      "Metric": "Test samples",
+      "Custom CNN": 509,
+      "ResNet50": 509,
+      "Difference (ResNet50 - CNN)": null
+    }
+  ]
+}
