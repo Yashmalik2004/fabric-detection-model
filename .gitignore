@@ -1,0 +1,25 @@
+# Local environments
+venv/
+.venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private training data
+fabric-dataset/
+fabric-dataset-clean/
+
+# Archived experiment artifacts (large model files)
+experiment_archive/
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
